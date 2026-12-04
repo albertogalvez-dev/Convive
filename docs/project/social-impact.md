@@ -27,7 +27,7 @@ Convive makes a reusable implementation of a sensitive educational reporting wor
 | Spanish territorial protocol modelling | [Regulatory context](../discovery/regulatory-context.md) |
 | Accessibility and regression testing | [Accessibility baseline](../testing/accessibility.md), [testing strategy](../testing/strategy.md) |
 | Security and privacy engineering | [Security documentation](../security/README.md), [security policy](../../SECURITY.md) |
-| Mentoring and financial support | [Aircury Summer of Code 2026 acknowledgement](../../NOTICE.md) |
+| Mentoring and financial support | [Aircury Summer of Code 2026 acknowledgement](../../NOTICE.md), [public programme announcement mentioning Convive](https://es.linkedin.com/posts/pepe-garc%C3%ADa-ruiz-321433263_summerofcode2026-talentoaircury-desarrollodesoftware-activity-7483411017910325248-grxR) |
 | Open-source reuse and contributions | [MIT license](../../LICENSE), [contribution guide](../../CONTRIBUTING.md) |
 
 ## Next priorities
