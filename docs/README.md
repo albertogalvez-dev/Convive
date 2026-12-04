@@ -4,6 +4,8 @@ This index points to maintained project documentation. The repository is a
 fictional-data demonstration; provider secrets, populated configuration,
 runtime evidence and meeting-specific material stay outside Git.
 
+- [Social impact and school reach](project/social-impact.md): bilingual mission,
+  maintainer-reported Granada deployments, evidence and boundaries of adoption claims.
 - [How to reach each part of Convive](access-map.md): the three ways in,
   what each is for, and what deliberately does not exist. Start here if you
   are looking at Convive rather than building it.
