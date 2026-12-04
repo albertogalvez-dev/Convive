@@ -1,6 +1,21 @@
 # Convive
 
-Convive is an open-source web application for secure student reporting and internal school case management.
+**Open-source software for preventing and addressing school bullying and cyberbullying in Spanish secondary schools.**
+
+Convive helps students speak up and school safeguarding professionals assess concerns, coordinate actions and follow up on cases. It is designed to reduce barriers to reporting while keeping decisions in the hands of authorised people.
+
+[Website](https://conviveaula.com) · [Public demonstration](https://app.conviveaula.com) · [Social impact / Impacto social](docs/project/social-impact.md) · [Technical documentation](docs/README.md) · [MIT license](LICENSE)
+
+## Mission and reach
+
+- **Four secondary schools in Granada, Spain:** deployments reported by the project maintainer as of 4 December 2026; scope and supporting evidence are not independently verified in this repository.
+- **19 Spanish jurisdictions:** source-linked modelling of school-bullying protocols for all 17 autonomous communities, Ceuta and Melilla. This is design coverage, not an adoption count.
+- **Open source:** reusable code, technical documentation and a publicly available fictional-data demonstration.
+- **Aircury Summer of Code 2026:** developed with mentoring and financial support, as described in [NOTICE.md](NOTICE.md).
+
+The public demonstration remains fictional-data-only. The maintainer-reported school deployments do not establish authorisation to process real student data or measured safeguarding outcomes. See the [social impact and evidence statement](docs/project/social-impact.md) and [real-data governance gate](docs/governance/README.md).
+
+## How Convive works
 
 A student can report something happening to them, or to someone else, without
 creating an account. School staff review what arrives, decide whether it
@@ -558,6 +573,7 @@ The public demonstration and all development environments must use fictional dat
 | Security, privacy and the fictional-data gate                          | [Threat model and privacy engineering register](docs/security/README.md) and [security reporting policy](SECURITY.md)                                                                                        |
 | Operating, releasing and recovering the demonstration                  | [Operations runbooks](docs/operations/README.md), [controlled release workflow](docs/operations/controlled-release-workflow.md) and [backup and recovery](docs/operations/backup-and-recovery.md)            |
 | Verifying quality and the released journeys                            | [Testing strategy](docs/testing/strategy.md), [Playwright guide](docs/testing/playwright.md) and [accessibility guidance](docs/testing/accessibility.md)                                                     |
+| Social mission and school reach | [Social impact and deployment evidence](docs/project/social-impact.md) |
 | The reviewed project report                                            | [Spanish technical report](docs/project/technical-report-es.md) and [English technical report](docs/project/technical-report-en.md)                                                                          |
 
 The [documentation index](docs/README.md) contains the full maintained map.
